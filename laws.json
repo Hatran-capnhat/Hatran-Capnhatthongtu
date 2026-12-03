@@ -1,0 +1,439 @@
+{
+ "app": "hatran-vanban",
+ "ngay": "2026-12-03",
+ "ghi": "Lưu ý: giảm thuế GTGT 8% hết hạn 31/12/2026; lương tối thiểu vùng mới theo NĐ 399/2026 áp dụng từ 01/01/2027.",
+ "list": [
+  {
+   "g": "qlt",
+   "so": "Luật 108/2025/QH15",
+   "ten": "Luật Quản lý thuế",
+   "hl": "01/07/2026",
+   "gc": "Riêng phần hộ, cá nhân kinh doanh áp dụng từ 01/01/2026",
+   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541&classid=1&orggroupid=1"
+  },
+  {
+   "g": "qlt",
+   "so": "Nghị định 252/2026/NĐ-CP",
+   "ten": "Quy định chi tiết và biện pháp thi hành Luật Quản lý thuế (thời hạn khai, nộp thuế)",
+   "hl": "01/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Thông tư 89/2026/TT-BTC",
+   "ten": "Hướng dẫn Luật Quản lý thuế và NĐ 252/2026; mẫu tờ khai mới (01/GTGT từ kỳ tháng 7, quý III/2026)",
+   "hl": "01/07/2026",
+   "gc": "Thay thế Thông tư 80/2021/TT-BTC",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Thông tư 90/2026/TT-BTC",
+   "ten": "Đăng ký thuế; chấm dứt, khôi phục hiệu lực mã số thuế (mẫu 24/ĐKT, 17/TB-ĐKT, 18/TB-ĐKT)",
+   "hl": "01/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Thông tư 94/2026/TT-BTC",
+   "ten": "Quản lý tuân thủ và rủi ro trong quản lý thuế",
+   "hl": "01/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Nghị định 255/2026/NĐ-CP",
+   "ten": "Quản lý thuế đối với giao dịch liên kết",
+   "hl": "01/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Nghị định 245/2026/NĐ-CP",
+   "ten": "Gia hạn thời hạn nộp thuế GTGT, TNDN, TNCN, tiền thuê đất năm 2026",
+   "hl": "Xem văn bản",
+   "gc": "Hạn gửi đề nghị gia hạn theo từng kỳ",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Nghị định 291/2026/NĐ-CP",
+   "ten": "Sửa đổi NĐ 125/2020/NĐ-CP về xử phạt vi phạm hành chính thuế, hóa đơn",
+   "hl": "Xem văn bản",
+   "gc": "Đối chiếu ngày hiệu lực",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Thông tư 109/2026/TT-BTC",
+   "ten": "Quản lý hoạt động kinh doanh dịch vụ làm thủ tục về thuế",
+   "hl": "24/07/2026",
+   "gc": "Liên quan trực tiếp dịch vụ kê khai thuế",
+   "url": ""
+  },
+  {
+   "g": "hd",
+   "so": "Nghị định 254/2026/NĐ-CP",
+   "ten": "Hóa đơn điện tử, chứng từ điện tử",
+   "hl": "01/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "hd",
+   "so": "Thông tư 91/2026/TT-BTC",
+   "ten": "Định dạng, đăng ký, sử dụng, xử lý sai sót hóa đơn, chứng từ điện tử",
+   "hl": "01/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Luật 48/2024/QH15",
+   "ten": "Luật Thuế giá trị gia tăng",
+   "hl": "01/07/2025",
+   "gc": "Sửa đổi bởi Luật 149/2025/QH15 (01/01/2026) và Luật 09/2026/QH16",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Luật 149/2025/QH15",
+   "ten": "Sửa đổi Luật Thuế GTGT (ngưỡng doanh thu hộ kinh doanh 500 triệu/năm)",
+   "hl": "01/01/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Nghị định 181/2025/NĐ-CP",
+   "ten": "Quy định chi tiết Luật Thuế GTGT",
+   "hl": "01/07/2025",
+   "gc": "Sửa đổi bởi NĐ 359/2025 (01/01/2026), NĐ 144/2026 (20/06/2026)",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Nghị định 359/2025/NĐ-CP",
+   "ten": "Sửa đổi NĐ 181/2025 hướng dẫn Luật Thuế GTGT",
+   "hl": "01/01/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Nghị định 144/2026/NĐ-CP",
+   "ten": "Sửa đổi NĐ 181/2025 hướng dẫn Luật Thuế GTGT",
+   "hl": "20/06/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Thông tư 69/2025/TT-BTC",
+   "ten": "Hướng dẫn Luật Thuế GTGT và NĐ 181/2025",
+   "hl": "01/07/2025",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Nghị quyết 204/2025/QH15",
+   "ten": "Giảm thuế GTGT 2% (10% xuống 8%) đến hết 31/12/2026",
+   "hl": "01/07/2025 – 31/12/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "gtgt",
+   "so": "Nghị định 174/2025/NĐ-CP",
+   "ten": "Hướng dẫn giảm thuế GTGT theo NQ 204/2025/QH15",
+   "hl": "01/07/2025 – 31/12/2026",
+   "gc": "Hết hiệu lực sau 31/12/2026",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Luật 67/2025/QH15",
+   "ten": "Luật Thuế thu nhập doanh nghiệp (thuế suất 15%, 17%, 20% theo doanh thu)",
+   "hl": "01/10/2025",
+   "gc": "Áp dụng từ kỳ tính thuế năm 2025",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Nghị định 320/2025/NĐ-CP",
+   "ten": "Quy định chi tiết Luật Thuế TNDN",
+   "hl": "15/12/2025",
+   "gc": "Sửa đổi bởi NĐ 141/2026/NĐ-CP",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Thông tư 20/2026/TT-BTC",
+   "ten": "Hướng dẫn Luật Thuế TNDN và NĐ 320/2025",
+   "hl": "12/03/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Nghị quyết 198/2025/QH15",
+   "ten": "Cơ chế đặc biệt phát triển kinh tế tư nhân: miễn thuế TNDN 3 năm cho DNNVV mới thành lập; bãi bỏ lệ phí môn bài từ 01/01/2026",
+   "hl": "17/05/2025",
+   "gc": "Khoản 4 Điều 10",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Nghị định 20/2026/NĐ-CP",
+   "ten": "Hướng dẫn chính sách hỗ trợ theo NQ 198/2025 (miễn thuế TNDN 3 năm, điều kiện tại khoản 3 Điều 7)",
+   "hl": "Xem văn bản",
+   "gc": "Áp dụng từ kỳ tính thuế năm 2025",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Nghị quyết 43/2026/QH16",
+   "ten": "Giảm 30% thuế TNDN, TNCN phải nộp kỳ 2026, 2027 cho doanh nghiệp, hộ kinh doanh doanh thu ≤ 10 tỷ",
+   "hl": "Xem văn bản",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Nghị định 398/2026/NĐ-CP",
+   "ten": "Hướng dẫn giảm 30% thuế TNDN kỳ 2026, 2027 theo NQ 43/2026/QH16",
+   "hl": "29/10/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "tndn",
+   "so": "Nghị định 141/2026/NĐ-CP",
+   "ten": "Miễn thuế TNDN cho doanh nghiệp doanh thu năm ≤ 1 tỷ; nâng ngưỡng hóa đơn điện tử hộ kinh doanh lên 1 tỷ",
+   "hl": "01/01/2026",
+   "gc": "Sửa đổi NĐ 68/2026 và NĐ 320/2025; đối chiếu ngày hiệu lực",
+   "url": ""
+  },
+  {
+   "g": "chung",
+   "so": "Luật 09/2026/QH16",
+   "ten": "Sửa đổi Luật Thuế TNCN, GTGT, TNDN, TTĐB; Chính phủ quy định ngưỡng doanh thu",
+   "hl": "24/04/2026",
+   "gc": "Điều 1–3 áp dụng từ 01/01/2026",
+   "url": ""
+  },
+  {
+   "g": "tncn",
+   "so": "Luật 109/2025/QH15",
+   "ten": "Luật Thuế thu nhập cá nhân: biểu lũy tiến 5 bậc (5%, 10%, 20%, 30%, 35%)",
+   "hl": "01/07/2026",
+   "gc": "Thu nhập tiền lương, kinh doanh áp dụng cho kỳ tính thuế 2026",
+   "url": ""
+  },
+  {
+   "g": "tncn",
+   "so": "Nghị quyết 110/2025/UBTVQH15",
+   "ten": "Giảm trừ gia cảnh: bản thân 15,5 triệu/tháng, người phụ thuộc 6,2 triệu/tháng",
+   "hl": "01/01/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "tncn",
+   "so": "Nghị định 253/2026/NĐ-CP",
+   "ten": "Quy định chi tiết Luật Thuế TNCN 2025",
+   "hl": "01/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "tncn",
+   "so": "Thông tư 87/2026/TT-BTC",
+   "ten": "Hướng dẫn thuế TNCN (người phụ thuộc, thủ tục)",
+   "hl": "Xem văn bản",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "hkd",
+   "so": "Nghị định 68/2026/NĐ-CP",
+   "ten": "Chính sách thuế, quản lý thuế hộ, cá nhân kinh doanh",
+   "hl": "05/03/2026",
+   "gc": "Sửa đổi bởi NĐ 141/2026",
+   "url": ""
+  },
+  {
+   "g": "hkd",
+   "so": "Thông tư 18/2026/TT-BTC",
+   "ten": "Hồ sơ, thủ tục quản lý thuế hộ, cá nhân kinh doanh",
+   "hl": "05/03/2026",
+   "gc": "Sửa đổi bởi TT 50/2026 (13/05/2026)",
+   "url": ""
+  },
+  {
+   "g": "hkd",
+   "so": "Thông tư 152/2025/TT-BTC",
+   "ten": "Hướng dẫn ghi sổ kế toán hộ kinh doanh, cá nhân kinh doanh",
+   "hl": "Xem văn bản",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "ttdb",
+   "so": "Luật 66/2025/QH15",
+   "ten": "Luật Thuế tiêu thụ đặc biệt",
+   "hl": "01/01/2026",
+   "gc": "Hướng dẫn: NĐ 360/2025, TT 158/2025",
+   "url": ""
+  },
+  {
+   "g": "kt",
+   "so": "Luật 88/2015/QH13",
+   "ten": "Luật Kế toán (đã được sửa đổi, bổ sung)",
+   "hl": "01/01/2017",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "kt",
+   "so": "Thông tư 99/2025/TT-BTC",
+   "ten": "Chế độ kế toán doanh nghiệp (thay TT 200/2014): B01 đổi tên Báo cáo tình hình tài chính, thêm TK 215, 332",
+   "hl": "01/01/2026",
+   "gc": "Áp dụng năm tài chính bắt đầu từ 01/01/2026; HTKK 5.7.7 trở lên có Bộ BCTC TT99",
+   "url": ""
+  },
+  {
+   "g": "kt",
+   "so": "Thông tư 58/2026/TT-BTC",
+   "ten": "Chế độ kế toán doanh nghiệp siêu nhỏ",
+   "hl": "Xem văn bản",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Luật 76/2025/QH15",
+   "ten": "Sửa đổi Luật Doanh nghiệp 2020 (giải thể tại Điều 207–210)",
+   "hl": "01/07/2025",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Nghị định 168/2025/NĐ-CP",
+   "ten": "Đăng ký doanh nghiệp, đăng ký giải thể",
+   "hl": "01/07/2025",
+   "gc": "Sửa đổi bởi NĐ 296/2026/NĐ-CP (23/07/2026)",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Nghị định 296/2026/NĐ-CP",
+   "ten": "Sửa đổi NĐ 168/2025 về đăng ký doanh nghiệp",
+   "hl": "23/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Thông tư 68/2025/TT-BTC",
+   "ten": "Biểu mẫu đăng ký doanh nghiệp, hộ kinh doanh",
+   "hl": "01/07/2025",
+   "gc": "Sửa đổi bởi TT 121/2026/TT-BTC",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Thông tư 121/2026/TT-BTC",
+   "ten": "Thay thế 9 biểu mẫu đăng ký doanh nghiệp (mẫu 1–5, 10, 12, 27, 30), bãi bỏ mẫu 11",
+   "hl": "21/08/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Thông tư 64/2025/TT-BTC",
+   "ten": "Thu 50% lệ phí đăng ký doanh nghiệp, hộ kinh doanh",
+   "hl": "01/07/2025 – 31/12/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Quyết định 1933/QĐ-BTC",
+   "ten": "Công bố thủ tục chấm dứt hiệu lực mã số thuế khi giải thể",
+   "hl": "20/07/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "ld",
+   "so": "Bộ luật 45/2019/QH14",
+   "ten": "Bộ luật Lao động",
+   "hl": "01/01/2021",
+   "gc": "Đã được sửa đổi bởi nhiều luật năm 2024, 2025",
+   "url": ""
+  },
+  {
+   "g": "ld",
+   "so": "Luật 41/2024/QH15",
+   "ten": "Luật Bảo hiểm xã hội",
+   "hl": "01/07/2025",
+   "gc": "Đang có dự thảo sửa đổi năm 2026",
+   "url": ""
+  },
+  {
+   "g": "ld",
+   "so": "Nghị định 158/2025/NĐ-CP",
+   "ten": "Hướng dẫn Luật Bảo hiểm xã hội về BHXH bắt buộc",
+   "hl": "01/07/2025",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "ld",
+   "so": "Luật 74/2025/QH15",
+   "ten": "Luật Việc làm (bảo hiểm thất nghiệp: người lao động đóng tối đa 1%)",
+   "hl": "01/01/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "ld",
+   "so": "Nghị định 374/2025/NĐ-CP",
+   "ten": "Hướng dẫn Luật Việc làm về bảo hiểm thất nghiệp",
+   "hl": "01/01/2026",
+   "gc": "",
+   "url": ""
+  },
+  {
+   "g": "ld",
+   "so": "Nghị định 293/2025/NĐ-CP",
+   "ten": "Lương tối thiểu vùng 2026 (vùng I 5.310.000, vùng II 4.730.000, vùng III 4.140.000 đồng/tháng)",
+   "hl": "01/01/2026 – 31/12/2026",
+   "gc": "Thay bởi NĐ 399/2026 từ 01/01/2027",
+   "url": ""
+  },
+  {
+   "g": "ld",
+   "so": "Nghị định 399/2026/NĐ-CP",
+   "ten": "Lương tối thiểu vùng 2027 (vùng I 5.700.000, vùng II 5.080.000, vùng III 4.450.000 đồng/tháng)",
+   "hl": "01/01/2027",
+   "gc": "Thay thế NĐ 293/2025",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/399_2026_nd-cp_02112026_6-signed.signed.pdf"
+  },
+  {
+   "g": "ld",
+   "so": "Nghị định 283/2026/NĐ-CP",
+   "ten": "Xử phạt vi phạm hành chính lĩnh vực lao động, bảo hiểm xã hội",
+   "hl": "Xem văn bản",
+   "gc": "Ban hành 16/07/2026",
+   "url": ""
+  }
+ ]
+}
