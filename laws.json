@@ -1,7 +1,7 @@
 {
  "app": "hatran-vanban",
- "ngay": "2026-12-03",
- "ghi": "Lưu ý: giảm thuế GTGT 8% hết hạn 31/12/2026; lương tối thiểu vùng mới theo NĐ 399/2026 áp dụng từ 01/01/2027.",
+ "ngay": "2026-12-10",
+ "ghi": "Mới: Luật 33/2026/QH16 (miễn TNDN 3 năm DNNVV, hiệu lực 01/01/2027), NQ 63/2026/QH16 xóa nợ môn bài. Lưu ý: giảm thuế GTGT 8% hết hạn 31/12/2026, chưa có văn bản gia hạn; hạn nộp thuế gia hạn quý III/2026 là 30/12/2026; lương tối thiểu vùng mới theo NĐ 399/2026 từ 01/01/2027.",
  "list": [
   {
    "g": "qlt",
@@ -56,7 +56,7 @@
    "so": "Nghị định 245/2026/NĐ-CP",
    "ten": "Gia hạn thời hạn nộp thuế GTGT, TNDN, TNCN, tiền thuê đất năm 2026",
    "hl": "Xem văn bản",
-   "gc": "Hạn gửi đề nghị gia hạn theo từng kỳ",
+   "gc": "Thuế tháng 6–9/2026 nộp chậm nhất 21/12/2026; quý III/2026 và TNDN tạm nộp quý III chậm nhất 30/12/2026",
    "url": ""
   },
   {
@@ -73,6 +73,14 @@
    "ten": "Quản lý hoạt động kinh doanh dịch vụ làm thủ tục về thuế",
    "hl": "24/07/2026",
    "gc": "Liên quan trực tiếp dịch vụ kê khai thuế",
+   "url": ""
+  },
+  {
+   "g": "qlt",
+   "so": "Nghị quyết 63/2026/QH16",
+   "ten": "Xóa nợ lệ phí môn bài và tiền chậm nộp cho người nộp thuế ngừng hoạt động chưa đóng MST hoặc không hoạt động tại địa chỉ đăng ký (đến 23/10/2026); không phải lập hồ sơ đề nghị",
+   "hl": "21/11/2026 – 30/06/2028",
+   "gc": "Cục Thuế triển khai tại Công điện 36/CĐ-CT",
    "url": ""
   },
   {
@@ -160,7 +168,7 @@
    "so": "Luật 67/2025/QH15",
    "ten": "Luật Thuế thu nhập doanh nghiệp (thuế suất 15%, 17%, 20% theo doanh thu)",
    "hl": "01/10/2025",
-   "gc": "Áp dụng từ kỳ tính thuế năm 2025",
+   "gc": "Áp dụng từ kỳ tính thuế năm 2025; sửa đổi bởi Luật 33/2026/QH16 (01/01/2027)",
    "url": ""
   },
   {
@@ -220,6 +228,14 @@
    "url": ""
   },
   {
+   "g": "tndn",
+   "so": "Luật 33/2026/QH16",
+   "ten": "Sửa đổi Luật Thuế TNDN, Thuế sử dụng đất phi nông nghiệp, Thuế TNCN: miễn thuế TNDN 3 năm cho DNNVV từ khi cấp GCN lần đầu; DN doanh thu ≤ 10 tỷ được chọn cách tính thuế; đất bỏ hoang thuế suất 0,2%",
+   "hl": "01/01/2027",
+   "gc": "Thông qua 20/11/2026; một số quy định có mốc hiệu lực riêng",
+   "url": ""
+  },
+  {
    "g": "chung",
    "so": "Luật 09/2026/QH16",
    "ten": "Sửa đổi Luật Thuế TNCN, GTGT, TNDN, TTĐB; Chính phủ quy định ngưỡng doanh thu",
@@ -232,7 +248,7 @@
    "so": "Luật 109/2025/QH15",
    "ten": "Luật Thuế thu nhập cá nhân: biểu lũy tiến 5 bậc (5%, 10%, 20%, 30%, 35%)",
    "hl": "01/07/2026",
-   "gc": "Thu nhập tiền lương, kinh doanh áp dụng cho kỳ tính thuế 2026",
+   "gc": "Thu nhập tiền lương, kinh doanh áp dụng cho kỳ tính thuế 2026; sửa đổi bởi Luật 33/2026/QH16 (01/01/2027)",
    "url": ""
   },
   {
@@ -337,6 +353,14 @@
    "ten": "Sửa đổi NĐ 168/2025 về đăng ký doanh nghiệp",
    "hl": "23/07/2026",
    "gc": "",
+   "url": ""
+  },
+  {
+   "g": "dn",
+   "so": "Luật Phát triển doanh nghiệp nhỏ và vừa (2026)",
+   "ten": "Thay Luật Hỗ trợ DNNVV 2017: hỗ trợ mặt bằng, mua sắm công gói thầu dưới 20 tỷ, ưu đãi thuế",
+   "hl": "01/07/2027",
+   "gc": "Thông qua 20/11/2026; đối chiếu số hiệu khi đăng công báo",
    "url": ""
   },
   {
